@@ -1,0 +1,6 @@
+{
+  "name": "CodeSense AI",
+  "description": "An AI-powered personalized coding assistant that predicts problem difficulty and analyzes competitive programmer skills across LeetCode, Codeforces, and CodeChef.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
